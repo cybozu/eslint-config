@@ -1,10 +1,7 @@
 // Restricts which files can import a module.
 //
 // Ported from eslint-plugin-strict-dependencies 1.3.35
-// (https://github.com/knowledge-work/eslint-plugin-strict-dependencies),
-// which calls `context.getFilename()` removed in ESLint 10.
-// It also includes an unreleased upstream fix for `paths` without `baseUrl`
-// (https://github.com/knowledge-work/eslint-plugin-strict-dependencies/pull/198).
+// (https://github.com/knowledge-work/eslint-plugin-strict-dependencies).
 // The options and the behavior are kept compatible so that the rule can replace
 // the original one by only changing the plugin and the rule name.
 //
