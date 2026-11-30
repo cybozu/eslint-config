@@ -22,7 +22,6 @@ Not enabled by the preset.
 Restricts which files can import a module.
 This rule is ported from [eslint-plugin-strict-dependencies](https://github.com/knowledge-work/eslint-plugin-strict-dependencies) 1.3.35 (MIT License, Copyright (c) 2021 Knowledge Work), and accepts the same options.
 It also includes the fix for `compilerOptions.paths` without `baseUrl` ([knowledge-work/eslint-plugin-strict-dependencies#198](https://github.com/knowledge-work/eslint-plugin-strict-dependencies/pull/198)).
-eslint-plugin-strict-dependencies supports ESLint 10 since 2.0.0, so you can also use it directly.
 
 ```js
 // eslint.config.mjs
@@ -72,5 +71,4 @@ All restrictions whose `module` matches the import path are checked, and the imp
 #### Acknowledgements
 
 `kintone/strict-dependencies` is based on [eslint-plugin-strict-dependencies](https://github.com/knowledge-work/eslint-plugin-strict-dependencies) by [Knowledge Work](https://github.com/knowledge-work).
-We have used it for a long time to keep the dependencies between modules in order, and ported it here when no released version supported ESLint 10.
 Many thanks to the authors and contributors for creating and maintaining it.
