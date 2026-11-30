@@ -3,8 +3,9 @@
 // Ported from eslint-plugin-strict-dependencies 1.3.35
 // (https://github.com/knowledge-work/eslint-plugin-strict-dependencies),
 // which calls `context.getFilename()` removed in ESLint 10.
-// It also includes an unreleased upstream fix for `paths` without `baseUrl`
+// It also includes the fix for `paths` without `baseUrl`
 // (https://github.com/knowledge-work/eslint-plugin-strict-dependencies/pull/198).
+// Both fixes were released in eslint-plugin-strict-dependencies 2.0.0.
 // The options and the behavior are kept compatible so that the rule can replace
 // the original one by only changing the plugin and the rule name.
 //
