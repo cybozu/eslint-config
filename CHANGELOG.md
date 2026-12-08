@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [26.3.1](https://github.com/cybozu/eslint-config/compare/v26.3.0...v26.3.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies ([#1059](https://github.com/cybozu/eslint-config/issues/1059)) ([23d253c](https://github.com/cybozu/eslint-config/commit/23d253c8c0cfebfbfa37728ee3f62b7bf852e8a5))
+
 ## [26.3.0](https://github.com/cybozu/eslint-config/compare/v26.2.0...v26.3.0) (2026-11-30)
 
 
