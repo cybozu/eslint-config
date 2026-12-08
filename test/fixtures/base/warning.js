@@ -20,3 +20,7 @@ foo(() => {
     });
   });
 });
+
+// no-multi-spaces keeps ignoring spaces in properties (key-spacing reports them)
+const aligned = {a:   1};
+alert(aligned.a);

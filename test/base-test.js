@@ -29,6 +29,7 @@ describe("base", () => {
           "array-callback-return",
           "max-params",
           "max-nested-callbacks",
+          "@stylistic/key-spacing",
         ],
       },
       "ok.js": {},
